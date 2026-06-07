@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PBT 02: HTML5 Forms & Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bài tập thực hành 02: Biểu mẫu, Validation & Đa phương tiện</h1>
+        <p>Họ và tên: [Tên của bạn] - Mã SV: [Mã sinh viên]</p>
+    </header>
+
+    <main>
+        <section id="media-section">
+            <h2>1. Đa phương tiện (Media)</h2>
+            <article class="media-container">
+                <h3>Video</h3>
+                <video width="400" controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ thẻ video.
+                </video>
+            </article>
+
+            <article class="media-container">
+                <h3>Audio</h3>
+                <audio controls>
+                    <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+                    Trình duyệt của bạn không hỗ trợ thẻ audio.
+                </audio>
+            </article>
+        </section>
+
+        <section id="form-section">
+            <h2>2. Biểu mẫu đăng ký (Forms & Validation)</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="fullname">Họ và tên:</label>
+                    <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Nhập họ và tên">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Địa chỉ Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu:</label>
+                    <input type="password" id="password" name="password" required minlength="6" placeholder="Ít nhất 6 ký tự">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Ngày sinh:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Giới tính:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="male" name="gender" value="Nam" required>
+                        <label for="male">Nam</label>
+                        <input type="radio" id="female" name="gender" value="Nữ">
+                        <label for="female">Nữ</label>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Tôi đồng ý với các điều khoản</label>
+                </div>
+
+                <button type="submit">Đăng ký</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
